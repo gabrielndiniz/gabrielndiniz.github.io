@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Technical Skills - Gabriel Nóbile Diniz</title>
-    <meta name="description" content="Explore Gabriel Nóbile Diniz's technical skills in game development, including Unreal Engine, Unity, C++, C#, and specialized game development techniques.">
+    <meta name="description" content="Explore Gabriel Nóbile Diniz's technical skills in game development, including Unreal Engine 5, C++, the Gameplay Ability System, game AI, automated testing, Unity and C#.">
     
     <!-- Favicon -->
     <!-- <link rel="icon" type="image/png" href="../images/favicon.png"> -->
@@ -75,7 +75,7 @@
                 <h1>Technical Skills</h1>
                 
                 <div class="skills-intro">
-                    <p>I've developed expertise in multiple game engines and programming languages through dedicated self-study over the past 6 years. My technical skill set spans game engines, programming languages, and specialized game development techniques, allowing me to tackle a wide range of projects and challenges.</p>
+                    <p>I have built my skills in game engines and programming languages over 8 years of game development, first through dedicated self-study and, since July 2026, in daily studio work as a Gameplay Programmer on Unreal Engine 5 titles. My technical skill set spans game engines, programming languages, gameplay systems and the production practices of a professional team.</p>
                 </div>
                 
                 <div class="skills-grid">
@@ -90,18 +90,20 @@
                                     <span class="skill-dot filled"></span>
                                     <span class="skill-dot filled"></span>
                                     <span class="skill-dot filled"></span>
-                                    <span class="skill-dot"></span>
+                                    <span class="skill-dot filled"></span>
                                 </div>
                             </div>
-                            <p>Unreal Engine is my preferred development environment. I'm proficient in both Blueprint visual scripting and C++ development within the Unreal ecosystem. My experience includes:</p>
+                            <p>Unreal Engine is my preferred development environment and the one I use professionally every day, in both C++ and Blueprint visual scripting. My experience includes:</p>
                             <ul>
-                                <li>Creating complex gameplay systems using Blueprints</li>
-                                <li>Extending engine functionality with custom C++ components</li>
-                                <li>Implementing multiplayer functionality</li>
+                                <li>Building gameplay systems in C++ and exposing them to designers through Blueprints and data assets</li>
+                                <li>Structuring features as reusable plugins shared between projects</li>
+                                <li>Data-driven design with Data Assets, DataTables and Curves, so tuning never needs a code change</li>
+                                <li>Enhanced Input, with every player command as an input action in a mapping context</li>
+                                <li>Save games, level travel and localization in English and Brazilian Portuguese</li>
                                 <li>Developing VR experiences with Unreal's VR framework</li>
-                                <li>Optimizing performance for various platforms</li>
+                                <li>Measuring and optimizing performance, including packaged builds</li>
                             </ul>
-                            <p>Projects like "Stand For Amazonian Forest" and "ToVRe Defense" showcase my Unreal Engine capabilities.</p>
+                            <p>Personal projects like "Stand For Amazonian Forest" and "ToVRe Defense" showcase my earlier Unreal Engine work.</p>
                         </div>
                         
                         <div class="skill-item">
@@ -137,15 +139,16 @@
                                     <span class="skill-dot filled"></span>
                                     <span class="skill-dot filled"></span>
                                     <span class="skill-dot filled"></span>
-                                    <span class="skill-dot"></span>
+                                    <span class="skill-dot filled"></span>
                                     <span class="skill-dot"></span>
                                 </div>
                             </div>
-                            <p>I've developed a solid foundation in C++ programming, particularly within the context of Unreal Engine development. My C++ skills include:</p>
+                            <p>C++ is the language I work in every day as a Gameplay Programmer, within Unreal Engine. My C++ skills include:</p>
                             <ul>
-                                <li>Creating custom gameplay frameworks and components</li>
-                                <li>Implementing performance-critical systems</li>
-                                <li>Understanding memory management and optimization</li>
+                                <li>Designing gameplay components, subsystems and plugins with clear ownership and lifetimes</li>
+                                <li>Writing small, testable units: pure function libraries for math and physics, and structs paired with enums for classification</li>
+                                <li>Refactoring large classes into focused pieces without changing behavior</li>
+                                <li>Handling object lifetime, delegates and ticking safely in Unreal's framework</li>
                                 <li>Working with Unreal's API and extending engine functionality</li>
                             </ul>
                         </div>
@@ -161,7 +164,7 @@
                                     <span class="skill-dot"></span>
                                 </div>
                             </div>
-                            <p>C# is my strongest programming language, which I've used extensively in Unity development. My C# expertise includes:</p>
+                            <p>C# is the language I learned game programming in and used extensively in Unity development. My C# expertise includes:</p>
                             <ul>
                                 <li>Object-oriented programming principles and patterns</li>
                                 <li>Creating modular, reusable code systems</li>
@@ -194,8 +197,154 @@
                     </div>
                     
                     <div class="skill-category">
+                        <h2>Gameplay Systems & Production</h2>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <h3>Gameplay Ability System (GAS)</h3>
+                                <div class="skill-level">
+                                    <span class="skill-dot filled"></span>
+                                    <span class="skill-dot filled"></span>
+                                    <span class="skill-dot filled"></span>
+                                    <span class="skill-dot filled"></span>
+                                    <span class="skill-dot"></span>
+                                </div>
+                            </div>
+                            <p>I use Unreal's Gameplay Ability System as the backbone of combat and character systems. My GAS experience includes:</p>
+                            <ul>
+                                <li>Abilities, gameplay effects and attribute sets, with clamping and regeneration rules</li>
+                                <li>Damage resolution with resistances, critical hits and vulnerabilities</li>
+                                <li>Status effects, immunities and elemental build-up that stack and expire predictably</li>
+                                <li>Gameplay tags as the shared vocabulary between systems</li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <h3>Game AI</h3>
+                                <div class="skill-level">
+                                    <span class="skill-dot filled"></span>
+                                    <span class="skill-dot filled"></span>
+                                    <span class="skill-dot filled"></span>
+                                    <span class="skill-dot"></span>
+                                    <span class="skill-dot"></span>
+                                </div>
+                            </div>
+                            <p>I design and implement AI for enemies and for companion creatures. My game AI skills include:</p>
+                            <ul>
+                                <li>Enemy archetypes with distinct behaviors: a charger, a stalker that circles before striking, and a pack that reserves flank positions and takes turns attacking</li>
+                                <li>Perception-based targeting and reactive rules authored per archetype in data</li>
+                                <li>Behavior Trees and State Trees driven by data assets</li>
+                                <li>Companion animals that follow, come when called, react to the world and take shelter from the weather</li>
+                                <li>Priorities and interruptions between activities, so behavior stays believable</li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <h3>Automated Testing</h3>
+                                <div class="skill-level">
+                                    <span class="skill-dot filled"></span>
+                                    <span class="skill-dot filled"></span>
+                                    <span class="skill-dot filled"></span>
+                                    <span class="skill-dot filled"></span>
+                                    <span class="skill-dot"></span>
+                                </div>
+                            </div>
+                            <p>I treat tests as part of the feature. I set up the first automated tests on one project and helped grow that suite past 1,600 unit tests and 130 functional tests. My testing skills include:</p>
+                            <ul>
+                                <li>Unit and functional tests with Unreal's automation framework, run headless and in dedicated test levels</li>
+                                <li>Planning coverage from the feature's rules before writing code</li>
+                                <li>Checking that each test fails for the right reason before trusting it, including by mutating the code under test</li>
+                                <li>End-to-end functional tests that drive the real input path, one test per map</li>
+                                <li>Hunting down flaky tests and keeping the suite independent of the developer's machine</li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <h3>Save Systems & Data Integrity</h3>
+                                <div class="skill-level">
+                                    <span class="skill-dot filled"></span>
+                                    <span class="skill-dot filled"></span>
+                                    <span class="skill-dot filled"></span>
+                                    <span class="skill-dot filled"></span>
+                                    <span class="skill-dot"></span>
+                                </div>
+                            </div>
+                            <p>Save data is where small mistakes cost players the most, so I give it special care. My experience includes:</p>
+                            <ul>
+                                <li>Save points and state that persists across level travel</li>
+                                <li>Versioned save parts, so an older save still loads after the game's data changes</li>
+                                <li>Migrations that check their target before removing the source, and never drop data silently</li>
+                                <li>Proving save behavior in packaged builds, not only in the editor</li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <h3>UI, Animation & VFX Integration</h3>
+                                <div class="skill-level">
+                                    <span class="skill-dot filled"></span>
+                                    <span class="skill-dot filled"></span>
+                                    <span class="skill-dot filled"></span>
+                                    <span class="skill-dot"></span>
+                                    <span class="skill-dot"></span>
+                                </div>
+                            </div>
+                            <p>I connect gameplay code to what the player sees and hears, working alongside artists and animators. My experience includes:</p>
+                            <ul>
+                                <li>UMG widgets driven from C++: attribute HUD, status screen, dialogue with speaker portraits, and a software cursor that yields to the gamepad</li>
+                                <li>Localized text and voice that switch language live, in English and Brazilian Portuguese</li>
+                                <li>Migrating characters to a new skeleton and motion-matching animation set, and fixing locomotion and root-motion issues along the way</li>
+                                <li>Niagara ribbon trails and impact effects selected by gameplay data, plus stylized materials for them</li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <h3>Tooling, Build & Performance</h3>
+                                <div class="skill-level">
+                                    <span class="skill-dot filled"></span>
+                                    <span class="skill-dot filled"></span>
+                                    <span class="skill-dot filled"></span>
+                                    <span class="skill-dot"></span>
+                                    <span class="skill-dot"></span>
+                                </div>
+                            </div>
+                            <p>I care about the tools that keep a team fast and the main branch healthy. My experience includes:</p>
+                            <ul>
+                                <li>Build and test scripts: strict clean builds, a test runner split into shards, and static checks before code review</li>
+                                <li>A submit gate that blocks code from reaching the depot without a passing build and test receipt</li>
+                                <li>Profiling with Unreal Insights and memory reports to attribute frame spikes to their cause</li>
+                                <li>Repository hygiene: removing gigabytes of unused assets safely and enforcing code language conventions</li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <h3>Team Workflow & Tools</h3>
+                                <div class="skill-level">
+                                    <span class="skill-dot filled"></span>
+                                    <span class="skill-dot filled"></span>
+                                    <span class="skill-dot filled"></span>
+                                    <span class="skill-dot filled"></span>
+                                    <span class="skill-dot"></span>
+                                </div>
+                            </div>
+                            <p>I work inside a professional production pipeline, from the planning board to the main branch. My workflow skills include:</p>
+                            <ul>
+                                <li>Perforce version control with code review in Helix Swarm, on a depot shared with artists and designers</li>
+                                <li>Planning and tracking work in Jira and Linear, in weekly cycles</li>
+                                <li>Writing technical designs, framework documentation and guides for the art team</li>
+                                <li>AI-assisted development with Claude Code: directing a multi-step pipeline (rules, architecture, test coverage, implementation, review, QA) where I own the decisions and approve each step</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
                         <h2>Specialized Game Development Skills</h2>
-                        
+
                         <div class="skill-item">
                             <div class="skill-header">
                                 <h3>Procedural Generation</h3>
@@ -267,10 +416,10 @@
                     
                     <p>Current areas of focus for skill development include:</p>
                     <ul>
-                        <li>Advanced shader programming and visual effects</li>
-                        <li>Machine learning applications in game development</li>
+                        <li>Steamworks integration and online co-op</li>
+                        <li>Visual effects driven by gameplay, with Niagara</li>
                         <li>Advanced animation systems and character controllers</li>
-                        <li>Cross-platform development techniques</li>
+                        <li>Packaging, build automation and performance on modest hardware</li>
                     </ul>
                     
                     <p>This commitment to continuous learning ensures that my technical skills remain current and relevant in the rapidly evolving field of game development.</p>

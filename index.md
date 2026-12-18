@@ -1,6 +1,6 @@
-# Gabriel Nóbile Diniz - Game Developer & Interactive Experience Designer
+# Gabriel Nóbile Diniz - Game Developer & Gameplay Programmer
 
-Welcome to my professional portfolio! I'm a passionate game developer with 7 years of self-directed study and project experience, currently transitioning from engineering to pursue my true calling in game development. I specialize in creating engaging interactive experiences that combine technical excellence with creative design. My background in engineering gives me a unique perspective on problem-solving and system design in game development.
+Welcome to my professional portfolio! I'm a game developer with 8 years of experience, working as a Gameplay Programmer at a game studio, where I build gameplay systems in Unreal Engine 5 and C++. I specialize in creating engaging interactive experiences that combine technical excellence with creative design. My background in engineering gives me a unique perspective on problem-solving and system design in game development.
 
 ## Portfolio Projects
 
@@ -83,7 +83,7 @@ Game jams have been an important part of my development journey, allowing me to 
 
 ![Me!](images/foto.jpg "Me!")
 
-I'm Gabriel Nóbile Diniz, a passionate Game Developer with a background in Chemical Engineering from USP (Universidade de São Paulo, Brazil). For the past 6 years, I've been on a self-directed journey to master game development, driven by my passion for creating meaningful interactive experiences. I'm currently transitioning from my role as a Technical Coordinator in engineering to pursue my true calling in game development, where I can combine creativity with technical design excellence.
+I'm Gabriel Nóbile Diniz, a passionate Game Developer with a background in Chemical Engineering from USP (Universidade de São Paulo, Brazil). I have been making games for 8 years: first on a self-directed journey to master game development and, since July 2026, professionally as a Gameplay Programmer at a game studio. I left my role as a Technical Coordinator in engineering to follow that calling, and today it is my daily work.
 
 ### My Professional Values
 
@@ -114,13 +114,13 @@ When I'm not coding, you can find me:
 
 ### Career Objectives
 
-I'm passionate about creating engaging interactive experiences that combine technical excellence with creative design. My goal is to establish myself in the game development industry where I can apply my unique perspective as someone migrating from engineering, bringing analytical problem-solving skills together with creative vision.
+I'm passionate about creating engaging interactive experiences that combine technical excellence with creative design. My goal is to keep growing as a gameplay programmer and ship the games I work on, applying the perspective of someone who came from engineering: analytical problem-solving together with creative vision.
 
 If you'd like to discuss a potential project or have any questions, feel free to reach out to me. Let's create something amazing together!
 
 ## Education & Professional Development
 
-Over the past 6 years, I've dedicated myself to mastering game development through structured courses, tutorials, and hands-on projects. My approach to learning combines formal education with practical application, allowing me to build a comprehensive skill set in game development.
+Over the past 8 years, I've dedicated myself to mastering game development through structured courses, tutorials, and hands-on projects. My approach to learning combines formal education with practical application, allowing me to build a comprehensive skill set in game development.
 
 ### Formal Education
 - **Chemical Engineering** - Bachelor's Degree from USP (Universidade de São Paulo, Brazil)
